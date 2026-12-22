@@ -10,6 +10,16 @@
     ],
     "type": "flarum-extension",
     "license": "MIT",
+    "funding": [
+        {
+            "type": "github",
+            "url": "https://github.com/sponsors/datlechin"
+        },
+        {
+            "type": "other",
+            "url": "https://buymeacoffee.com/ngoquocdat"
+        }
+    ],
     "require": {
         "php": "^8.2",
         "flarum/core": "^2.0"

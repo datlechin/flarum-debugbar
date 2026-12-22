@@ -1,6 +1,6 @@
 # Debugbar for Flarum
 
-![License](https://img.shields.io/badge/license-MIT-blue.svg) [![Latest Stable Version](https://img.shields.io/packagist/v/datlechin/flarum-debugbar.svg)](https://packagist.org/packages/datlechin/flarum-debugbar) [![Total Downloads](https://img.shields.io/packagist/dt/datlechin/flarum-debugbar.svg)](https://packagist.org/packages/datlechin/flarum-debugbar)
+[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE.md) [![Latest Stable Version](https://img.shields.io/packagist/v/datlechin/flarum-debugbar.svg)](https://packagist.org/packages/datlechin/flarum-debugbar) [![Total Downloads](https://img.shields.io/packagist/dt/datlechin/flarum-debugbar.svg)](https://packagist.org/packages/datlechin/flarum-debugbar) [![Sponsor](https://img.shields.io/github/sponsors/datlechin?logo=githubsponsors&label=Sponsor)](https://github.com/sponsors/datlechin)
 
 A debug bar for Flarum 2.x. It sits at the bottom of every page and tells you what the server actually did: which queries ran and where from, where the time went, which events fired, what was read from the cache, who was authenticated and how.
 
@@ -180,6 +180,10 @@ Every request is wrapped by a middleware at the very top of the stack — ahead 
 The frontend reads that header off every request the page makes, so the bar lists them all and you can look at any of them. The profile behind a request is fetched from the API only when you actually open it.
 
 Nothing is injected into the HTML, and no assets are published outside Flarum's own pipeline.
+
+## Sponsors
+
+If this extension is useful to you, you can sponsor the work via [GitHub Sponsors](https://github.com/sponsors/datlechin) or [Buy Me a Coffee](https://buymeacoffee.com/ngoquocdat).
 
 ## Links
 
